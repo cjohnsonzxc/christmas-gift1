@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#231014">
+  <meta name="description" content="An interactive Christmas present to unwrap.">
+  <title>A Christmas Surprise</title>
+  <style>html { background: #211014; color-scheme: dark; } [hidden] { display: none !important; }</style>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./gift.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <div class="experience" aria-label="Christmas present" hidden>
+      <div class="stage">
+        <div class="scenery" aria-hidden="true">
+          <i style="--x:15%;--y:23%;--s:24px">✧</i><i style="--x:81%;--y:19%;--s:31px">✦</i>
+          <i style="--x:86%;--y:59%;--s:16px">✧</i><i style="--x:13%;--y:69%;--s:15px">✦</i>
+          <i style="--x:27%;--y:14%;--s:10px">✦</i><i style="--x:72%;--y:82%;--s:12px">✧</i>
+          <i style="--x:23%;--y:79%;--s:6px">✦</i><i style="--x:73%;--y:12%;--s:8px">✦</i>
+          <i style="--x:89%;--y:34%;--s:7px">✦</i><i style="--x:9%;--y:53%;--s:6px">✦</i>
+        </div>
+        <canvas id="present" width="960" height="848" aria-hidden="true"></canvas>
+      </div>
+      <button id="action" class="hint" type="button">
+        <span id="gesture-icon" class="gesture-icon" aria-hidden="true">◎</span>
+        <span id="instruction" role="status">Tap to untie the bow</span>
+        <span id="swipe-count" class="swipe-count" aria-hidden="true" hidden></span>
+      </button>
+    </div>
+    <section id="reveal" class="reveal" aria-labelledby="gift-title" hidden>
+      <div class="photo"><img id="gift-image" alt=""><span class="photo-fallback" aria-hidden="true">✦</span></div>
+      <div class="letter">
+        <h2 id="gift-title" tabindex="-1"></h2>
+        <div class="note">
+          <p id="note"></p>
+          <p class="signature" id="signature"></p>
+        </div>
+        <button type="button" id="replay" class="replay">Open it again <span aria-hidden="true">↺</span></button>
+      </div>
+    </section>
+    <noscript><p class="noscript">Turn on JavaScript to open your Christmas gift.</p></noscript>
+  </main>
+</body>
+</html>
