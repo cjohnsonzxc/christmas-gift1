@@ -4,7 +4,7 @@ window.gift = {
   sender: "Clay",
   note: "I hope you have a great Christmas in Mexico! Here's a gift card for a flower design class for when you're back in New York. But... based on the arrangements you've made recently, you may be teaching them some things!",
   image: "./gift-photo.jpg",
-  imageAlt: "Two cups of coffee on a warmly lit table",
+  imageAlt: "Two cups of coffee on a warmly lit table.",
   wrappingImage: "./wrapping-horses.jpg",
   wrappingScale: 1.7
 };
